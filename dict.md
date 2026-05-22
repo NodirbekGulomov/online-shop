@@ -1,0 +1,7 @@
+muammo
+
+maqsad
+
+goya
+
+natija
