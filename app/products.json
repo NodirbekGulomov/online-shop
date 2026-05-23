@@ -1,0 +1,7 @@
+[
+  {"id": 1, "nomi": "Asus ROG Strix Noutbuk", "narxi": 1500.00, "miqdori": 12},
+  {"id": 2, "nomi": "Simsiz o'yin sichqonchasi", "narxi": 45.50, "miqdori": 50},
+  {"id": 3, "nomi": "LG UltraWide Monitor", "narxi": 320.00, "miqdori": 8},
+  {"id": 4, "nomi": "Sony PlayStation 5", "narxi": 600.00, "miqdori": 15},
+  {"id": 5, "nomi": "Ergonomik klaviatura", "narxi": 75.00, "miqdori": 25}
+]

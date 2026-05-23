@@ -1,0 +1,6 @@
+[
+  {"id": 1, "nomi": "Elektronika", "description": "Barcha turdagi maishiy va raqamli elektr qurilmalari"},
+  {"id": 2, "nomi": "Kompyuterlar", "description": "Noutbuklar, shaxsiy kompyuterlar va ularning butlovchi qismlari"},
+  {"id": 3, "nomi": "Ofis jihozlari", "description": "Ish faoliyati va o'qish uchun zarur bo'lgan texnik vositalar"},
+  {"id": 4, "nomi": "Geyming", "description": "O'yin konsollari, geympadlar va geymerlar aksessuarlari"}
+]
